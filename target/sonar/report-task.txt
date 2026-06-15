@@ -1,0 +1,6 @@
+projectKey=atm_1
+serverUrl=http://host.docker.internal:9000
+serverVersion=26.1.0.118079
+dashboardUrl=http://host.docker.internal:9000/dashboard?id=atm_1
+ceTaskId=008f4040-9e8e-4843-bb6d-7ca8d27bf5c6
+ceTaskUrl=http://host.docker.internal:9000/api/ce/task?id=008f4040-9e8e-4843-bb6d-7ca8d27bf5c6
